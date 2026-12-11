@@ -6,7 +6,7 @@
 					"type" : "VISIONS",
 					"subtype" : "visionsHeroes",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"propagator" : "HERO"
 				}
 			}
@@ -20,7 +20,7 @@
 					"type" : "VISIONS",
 					"subtype" : "visionsHeroes",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"propagator" : "HERO"
 				}
 			}
@@ -34,7 +34,7 @@
 					"type" : "VISIONS",
 					"subtype" : "visionsHeroes",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"propagator" : "HERO"
 				}
 			}
@@ -48,7 +48,7 @@
 					"type" : "VISIONS",
 					"subtype" : "visionsHeroes",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"propagator" : "HERO"
 				}
 			}
@@ -62,7 +62,7 @@
 					"type" : "VISIONS",
 					"subtype" : "visionsHeroes",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"propagator" : "HERO"
 				}
 			}
@@ -76,7 +76,7 @@
 					"type" : "VISIONS",
 					"subtype" : "visionsHeroes",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"propagator" : "HERO"
 				}
 			}
@@ -90,7 +90,7 @@
 					"type" : "VISIONS",
 					"subtype" : "visionsHeroes",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"propagator" : "HERO"
 				}
 			}
